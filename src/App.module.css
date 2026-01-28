@@ -1,0 +1,254 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.welcomeCard {
+  background: linear-gradient(135deg, #FFF8E7 0%, #FFE4C4 100%);
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 24px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(205, 133, 63, 0.15);
+}
+
+.welcomeTitle {
+  margin: 0 0 8px 0;
+  font-size: 22px;
+  color: #8B4513;
+}
+
+.welcomeText {
+  margin: 0;
+  color: #A0522D;
+  font-size: 16px;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 18px;
+  color: #5D4037;
+}
+
+.newBtn {
+  background: linear-gradient(135deg, #8B5A2B 0%, #CD853F 100%);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(139, 90, 43, 0.3);
+  transition: transform 0.2s;
+}
+
+.newBtn:hover {
+  transform: scale(1.02);
+}
+
+.campaignList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+}
+
+.emptyEmoji {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.emptyHint {
+  font-size: 13px;
+  color: #bbb;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  color: #8B5A2B;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 8px 0;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.backBtn:hover {
+  text-decoration: underline;
+}
+
+.campaignDetail {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.campaignHeader {
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #F5F5F5;
+}
+
+.campaignTitle {
+  margin: 0 0 8px 0;
+  font-size: 22px;
+  color: #333;
+}
+
+.campaignDesc {
+  margin: 0 0 16px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.campaignActions {
+  display: flex;
+  gap: 12px;
+}
+
+.closeBtn {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 2px solid #ffc107;
+  background-color: #fff8e1;
+  color: #856404;
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.closeBtn:hover {
+  background-color: #ffecb3;
+}
+
+.deleteBtn {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 2px solid #dc3545;
+  background-color: #fff;
+  color: #dc3545;
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.deleteBtn:hover {
+  background-color: #ffebee;
+}
+
+.summarySection {
+  background-color: #FFF8E7;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.summaryTitle {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  color: #8B4513;
+}
+
+.summaryGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.summaryItem {
+  background-color: #fff;
+  padding: 8px 14px;
+  border-radius: 20px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.summaryName {
+  font-size: 14px;
+  color: #333;
+}
+
+.summaryQty {
+  background-color: #8B5A2B;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.noSummary {
+  color: #999;
+  margin: 0;
+  font-size: 14px;
+}
+
+.addOrderBtn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 2px dashed #CD853F;
+  background-color: transparent;
+  color: #8B5A2B;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.2s;
+}
+
+.addOrderBtn:hover {
+  background-color: #FFF8E7;
+}
+
+.ordersList {
+  margin-top: 20px;
+}
+
+.ordersTitle {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  color: #5D4037;
+}
+
+.footer {
+  text-align: center;
+  padding: 16px;
+  color: #999;
+  font-size: 13px;
+  border-top: 1px solid #E8E8E8;
+}

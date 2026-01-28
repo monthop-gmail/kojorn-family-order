@@ -1,0 +1,132 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 24px;
+  width: 100%;
+  max-width: 400px;
+  max-height: 80vh;
+  overflow: auto;
+}
+
+.title {
+  margin: 0 0 20px 0;
+  font-size: 20px;
+  color: #333;
+  text-align: center;
+}
+
+.memberList {
+  margin-bottom: 20px;
+}
+
+.memberItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: #F8F8F8;
+  margin-bottom: 8px;
+}
+
+.memberInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.emoji {
+  font-size: 24px;
+}
+
+.removeBtn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background-color: #ffebee;
+  color: #c62828;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.removeBtn:hover {
+  background-color: #ffcdd2;
+}
+
+.addForm {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.emojiSelect {
+  width: 60px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #E8E8E8;
+  font-size: 20px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 2px solid #E8E8E8;
+  font-size: 15px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #CD853F;
+}
+
+.addBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #8B5A2B 0%, #CD853F 100%);
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.addBtn:hover {
+  transform: scale(1.05);
+}
+
+.closeBtn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid #E8E8E8;
+  background-color: #fff;
+  color: #666;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.closeBtn:hover {
+  background-color: #f5f5f5;
+}
